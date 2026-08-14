@@ -1,0 +1,123 @@
+<div class="column-layout videochamada-wrapper">
+  <igx-banner class="alerta-traducao-previa">
+    <p>
+      Atenção: Configure a matriz de tradução selecionando a opção desejada antes de ligar a câmera!
+    </p>
+    <igx-icon class="icon">
+      mail
+    </igx-icon>
+  </igx-banner>
+  <div class="row-layout video-header-status">
+    <div class="column-layout video-title-layout">
+      <h3 class="content">
+        Sala de Chamada por Voz e Vídeo
+      </h3>
+      <p class="content">
+        Comunicação direta por voz em tempo real e de forma totalmente gratuita.
+      </p>
+    </div>
+    <igx-badge type="success" value="SALA ATIVA (INTERNET OK)" class="badge-estado-chamada"></igx-badge>
+  </div>
+  <div class="row-layout feeds-de-video">
+    <div class="column-layout feed-remoto">
+      <igx-avatar src="https://picsum.photos/id/1025/300/300" shape="circle" class="avatar-remoto"></igx-avatar>
+      <h6 class="nome-remoto">
+        Contato Estrangeiro (Traduzido)
+      </h6>
+      <div class="row-layout status-remoto-audio">
+        <igx-icon class="icon-remoto-mic">
+          volume_up
+        </igx-icon>
+        <p class="ig-typography__caption texto-traducao-ativa">
+          Tradução em tempo real ativa
+        </p>
+      </div>
+    </div>
+    <div class="column-layout feed-local">
+      <igx-avatar src="https://picsum.photos/id/1005/300/300" shape="circle" class="avatar-remoto"></igx-avatar>
+      <h6 class="nome-remoto">
+        Você (Emissor em Português)
+      </h6>
+      <div class="row-layout status-remoto-audio">
+        <igx-icon class="icon-local-mic">
+          mic
+        </igx-icon>
+        <p class="ig-typography__caption texto-traducao-ativa">
+          Seu microfone: Português
+        </p>
+      </div>
+    </div>
+  </div>
+  <div class="column-layout configuracoes-de-traducao">
+    <div class="row-layout video-header-status">
+      <h5 class="content">
+        Matriz de Tradução e Controles
+      </h5>
+      <igx-switch [(ngModel)]="checked" class="user-input">
+        Registrar conversas em áudio (Histórico)
+      </igx-switch>
+    </div>
+    <p class="ig-typography__body-2 content">
+      Selecione o idioma de recepção. O emissor fala em Português, o receptor ouve traduzido na voz original, e o emissor ouve de volta em Português.
+    </p>
+    <igx-radio-group alignment="vertical" [(ngModel)]="value" class="user-input">
+      <igx-radio [value]="1">
+        Opção 1: Português para Mandarim (E emissor ouve receptor em Português)
+      </igx-radio>
+      <igx-radio [value]="2">
+        Opção 2: Português para Inglês (E emissor ouve receptor em Português)
+      </igx-radio>
+      <igx-radio [value]="3">
+        Opção 3: Português para Francês (E emissor ouve receptor em Português)
+      </igx-radio>
+      <igx-radio [value]="4">
+        Opção 4: Português para Russo (E emissor ouve receptor em Português)
+      </igx-radio>
+      <igx-radio [value]="5">
+        Opção 5: Português para Espanhol (E emissor ouve receptor em Português)
+      </igx-radio>
+      <igx-radio [value]="6">
+        Opção 6: Português para Japonês (E emissor ouve receptor em Português)
+      </igx-radio>
+      <igx-radio [value]="7">
+        Opção 7: Português para Árabe (E emissor ouve receptor em Português)
+      </igx-radio>
+      <igx-radio [value]="8">
+        Opção 8: Português para Italiano (E emissor ouve receptor em Português)
+      </igx-radio>
+      <igx-radio [value]="9">
+        Opção 9: Português para Alemão (E emissor ouve receptor em Português)
+      </igx-radio>
+      <igx-radio [value]="10">
+        Opção 10: Português para Turco (E emissor ouve receptor em Português)
+      </igx-radio>
+    </igx-radio-group>
+    <div class="row-layout botoes-controles-de-midia">
+      <button igxButton="outlined" type="button" #toggleCameraButton [igxTooltipTarget]="cameraTooltip" [hideDelay]="0" [sticky]="true" [hasArrow]="true" class="toggle-camera-button">
+        <igx-icon>
+          videocam
+        </igx-icon>
+        <span>Câmera Ativa</span>
+      </button>
+      <div #cameraTooltip="tooltip" igxTooltip>
+        <div class="column-layout group">
+          <p class="content">
+            Atenção: Configure a matriz de tradução selecionando a opção desejada antes de ligar a câmera.
+          </p>
+        </div>
+      </div>
+      <button igxButton="outlined" type="button" class="toggle-camera-button">
+        <igx-icon>
+          mic
+        </igx-icon>
+        <span>Microfone Ativo</span>
+      </button>
+      <button igxButton="contained" type="button" class="desconectar-button">
+        <igx-icon>
+          call_end
+        </igx-icon>
+        <span>Encerrar Chamada</span>
+      </button>
+    </div>
+  </div>
+</div>

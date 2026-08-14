@@ -1,0 +1,91 @@
+:host {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: stretch;
+  align-content: flex-start;
+  gap: 16px 0;
+}
+.row-layout {
+  display: flex;
+}
+.cadastro-container {
+  justify-content: center;
+  align-items: center;
+  align-content: flex-start;
+  position: relative;
+  padding: 32px;
+  min-width: 50px;
+  min-height: 50px;
+  flex-shrink: 0;
+}
+.column-layout {
+  display: flex;
+  flex-direction: column;
+}
+.cadastro-header {
+  justify-content: flex-start;
+  align-items: stretch;
+  align-content: flex-start;
+  gap: 8px 0;
+  position: relative;
+  min-width: 50px;
+  min-height: 50px;
+  flex-shrink: 0;
+}
+.campos-cadastro {
+  justify-content: flex-start;
+  align-items: stretch;
+  align-content: flex-start;
+  gap: 16px 0;
+  position: relative;
+  min-width: 50px;
+  min-height: 50px;
+  flex-shrink: 0;
+}
+.formulario-cadastro {
+  justify-content: center;
+  align-items: stretch;
+  align-content: flex-start;
+  gap: 24px 0;
+  position: relative;
+  min-width: 320px;
+  max-width: 560px;
+  flex-grow: 1;
+  flex-shrink: 0;
+}
+.telefone-input {
+  height: max-content;
+  min-width: min-content;
+}
+.enviar-sms-button {
+  --ig-size: var(--ig-size-large);
+  height: max-content;
+}
+.finalizar-cadastro-button {
+  --background: var(--ig-success-500);
+  --ig-size: var(--ig-size-large);
+  height: max-content;
+}
+.banner-internet {
+  height: max-content;
+  min-width: min-content;
+  flex-shrink: 0;
+}
+.icon {
+  --size: 24px;
+  font-size: 24px;
+  width: 24px;
+  height: 24px;
+}
+.content {
+  height: max-content;
+  min-width: min-content;
+}
+.icon-g-6g-1-7c {
+  --size: 18px;
+  font-size: 18px;
+  width: 18px;
+  height: 18px;
+}

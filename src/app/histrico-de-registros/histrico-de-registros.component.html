@@ -1,0 +1,121 @@
+<div class="column-layout historico-wrapper">
+  <div class="column-layout historico-header-layout">
+    <h3 class="content">
+      Registros e Gravações de Conversas
+    </h3>
+    <p class="content">
+      Acesse os áudios e logs de chamadas salvos das suas conversas traduzidas em tempo real.
+    </p>
+  </div>
+  <div class="row-layout metrics-historico">
+    <igx-card class="metric-horas-conversa">
+      <igx-card-header>
+        <div igxCardThumbnail>
+          <igx-avatar shape="circle" class="avatar-elbn-8d avatar-elbn-8d_1">
+            <igx-icon class="icon">
+              timer
+            </igx-icon>
+          </igx-avatar>
+        </div>
+        <h3 igxCardHeaderTitle>
+          Tempo Total Traduzido
+        </h3>
+        <h5 igxCardHeaderSubtitle>
+          Subtitle goes here...
+        </h5>
+      </igx-card-header>
+      <igx-card-content>
+        <div class="column-layout column-layout-r-5e-5-2j">
+          <h3 class="content">
+            12h 45m
+          </h3>
+          <p class="ig-typography__body-2 content">
+            Conversações salvas
+          </p>
+        </div>
+      </igx-card-content>
+    </igx-card>
+    <igx-card class="metric-horas-conversa">
+      <igx-card-header>
+        <div igxCardThumbnail>
+          <igx-avatar shape="circle" class="avatar-7dj-1qs avatar-7dj-1qs_1">
+            <igx-icon class="icon_1">
+              library_music
+            </igx-icon>
+          </igx-avatar>
+        </div>
+        <h3 igxCardHeaderTitle>
+          Áudios Gravados
+        </h3>
+        <h5 igxCardHeaderSubtitle>
+          Subtitle goes here...
+        </h5>
+      </igx-card-header>
+      <igx-card-content>
+        <div class="column-layout column-layout-r-5e-5-2j">
+          <h3 class="content">
+            8 arquivos
+          </h3>
+          <p class="ig-typography__body-2 content">
+            Gravação local criptografada
+          </p>
+        </div>
+      </igx-card-content>
+    </igx-card>
+  </div>
+  <div class="column-layout lista-de-audio-salvos">
+    <h5 class="content">
+      Arquivos de Áudio Registrados
+    </h5>
+    <igx-list class="row-layout lista-gravacoes">
+      <igx-list-item [selected]="this.listaGravacoesSelectedItem != null && this.listaGravacoesSelectedItem === '0'" (click)="listaGravacoesSelectedItem = '0'" class="item-gravacao-1">
+        <span igxListThumbnail>
+          <igx-avatar shape="circle" class="avatar-0gjzf avatar-0gjzf_1">
+            <igx-icon class="icon">
+              audiotrack
+            </igx-icon>
+          </igx-avatar>
+        </span>
+        <span igxListLineTitle>Gravação com John Smith (Mandarim)</span>
+        <span igxListLineSubTitle>Duração: 14m 32s | Data: Hoje, 15:40 | Código Postal do Parceiro: 10001</span>
+        <span igxListAction>
+          <igx-icon class="icon-t-1-9gwf">
+            play_arrow
+          </igx-icon>
+        </span>
+      </igx-list-item>
+      <igx-list-item [selected]="this.listaGravacoesSelectedItem != null && this.listaGravacoesSelectedItem === '1'" (click)="listaGravacoesSelectedItem = '1'" class="item-gravacao-1">
+        <span igxListThumbnail>
+          <igx-avatar shape="circle" class="avatar-0gjzf avatar-0gjzf_2">
+            <igx-icon class="icon">
+              audiotrack
+            </igx-icon>
+          </igx-avatar>
+        </span>
+        <span igxListLineTitle>Gravação com Marie (Francês)</span>
+        <span igxListLineSubTitle>Duração: 35m 10s | Data: Ontem, 19:22 | Código Postal do Parceiro: 75001</span>
+        <span igxListAction>
+          <igx-icon class="icon-t-1-9gwf">
+            play_arrow
+          </igx-icon>
+        </span>
+      </igx-list-item>
+      <igx-list-item [selected]="this.listaGravacoesSelectedItem != null && this.listaGravacoesSelectedItem === '2'" (click)="listaGravacoesSelectedItem = '2'" class="item-gravacao-1">
+        <span igxListThumbnail>
+          <igx-avatar shape="circle" class="avatar-0gjzf avatar-0gjzf_3">
+            <igx-icon class="icon">
+              audiotrack
+            </igx-icon>
+          </igx-avatar>
+        </span>
+        <span igxListLineTitle>Gravação com Tanaka (Japonês)</span>
+        <span igxListLineSubTitle>Duração: 08m 15s | Data: 05 Out, 10:14 | Código Postal do Parceiro: 100-0001</span>
+        <span igxListAction>
+          <igx-icon class="icon-t-1-9gwf">
+            play_arrow
+          </igx-icon>
+        </span>
+      </igx-list-item>
+    </igx-list>
+  </div>
+</div>

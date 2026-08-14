@@ -1,0 +1,181 @@
+:host {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: stretch;
+  align-content: flex-start;
+  gap: 24px 0;
+}
+.column-layout {
+  display: flex;
+  flex-direction: column;
+}
+.videochamada-wrapper {
+  justify-content: flex-start;
+  align-items: stretch;
+  align-content: flex-start;
+  gap: 24px 0;
+  position: relative;
+  padding: 24px;
+  min-width: 50px;
+  min-height: 50px;
+  flex-shrink: 0;
+}
+.row-layout {
+  display: flex;
+}
+.video-header-status {
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  align-content: flex-start;
+  position: relative;
+  min-width: 50px;
+  min-height: 50px;
+  flex-shrink: 0;
+}
+.video-title-layout {
+  justify-content: flex-start;
+  align-items: stretch;
+  align-content: flex-start;
+  gap: 4px 0;
+  position: relative;
+  min-width: 50px;
+  min-height: 50px;
+}
+.feeds-de-video {
+  flex-wrap: wrap;
+  justify-content: space-evenly;
+  align-items: stretch;
+  align-content: flex-start;
+  gap: 16px;
+  position: relative;
+  min-width: 50px;
+  min-height: 50px;
+  flex-shrink: 0;
+}
+.feed-remoto {
+  background-color: #0B132B;
+  border-radius: 12px;
+  justify-content: center;
+  align-items: center;
+  align-content: flex-start;
+  gap: 12px 0;
+  position: relative;
+  min-width: 300px;
+  min-height: 320px;
+  flex-grow: 1;
+  flex-basis: 0;
+}
+.status-remoto-audio {
+  justify-content: center;
+  align-items: center;
+  align-content: flex-start;
+  gap: 0 8px;
+  position: relative;
+  min-width: 50px;
+  min-height: 50px;
+  flex-shrink: 0;
+}
+.feed-local {
+  background-color: #1C2541;
+  border-radius: 12px;
+  justify-content: center;
+  align-items: center;
+  align-content: flex-start;
+  gap: 12px 0;
+  position: relative;
+  min-width: 300px;
+  min-height: 320px;
+  flex-grow: 1;
+  flex-basis: 0;
+}
+.configuracoes-de-traducao {
+  background-color: var(--ig-surface-50);
+  border-radius: 8px;
+  justify-content: flex-start;
+  align-items: stretch;
+  align-content: flex-start;
+  gap: 16px 0;
+  position: relative;
+  padding: 16px;
+  min-width: 50px;
+  min-height: 50px;
+  flex-shrink: 0;
+}
+.botoes-controles-de-midia {
+  justify-content: center;
+  align-items: center;
+  align-content: flex-start;
+  gap: 0 16px;
+  position: relative;
+  min-width: 50px;
+  min-height: 50px;
+  flex-shrink: 0;
+}
+.group {
+  align-items: flex-start;
+}
+.alerta-traducao-previa {
+  height: max-content;
+  min-width: min-content;
+  flex-shrink: 0;
+}
+.badge-estado-chamada {
+  width: max-content;
+  height: max-content;
+}
+.icon {
+  --size: 24px;
+  font-size: 24px;
+  width: 24px;
+  height: 24px;
+}
+.content {
+  height: max-content;
+  min-width: min-content;
+}
+.avatar-remoto {
+  --ig-size: var(--ig-size-large);
+  --igx-avatar-background: transparent;
+}
+.nome-remoto {
+  color: var(--ig-surface-50);
+  height: max-content;
+  min-width: min-content;
+}
+.icon-remoto-mic {
+  --size: 18px;
+  font-size: 18px;
+  width: 18px;
+  height: 18px;
+  color: var(--ig-success-500);
+}
+.texto-traducao-ativa {
+  color: var(--ig-primary-200);
+  height: max-content;
+  min-width: min-content;
+}
+.icon-local-mic {
+  --size: 18px;
+  font-size: 18px;
+  width: 18px;
+  height: 18px;
+  color: var(--ig-primary-500);
+}
+.user-input {
+  width: max-content;
+  height: max-content;
+}
+.toggle-camera-button {
+  --ig-size: var(--ig-size-medium);
+  height: max-content;
+  flex-shrink: 0;
+}
+.desconectar-button {
+  --background: var(--ig-error-500);
+  --ig-size: var(--ig-size-medium);
+  height: max-content;
+  flex-shrink: 0;
+}

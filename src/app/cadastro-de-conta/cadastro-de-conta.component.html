@@ -1,0 +1,70 @@
+<div class="row-layout cadastro-container">
+  <form class="column-layout formulario-cadastro">
+    <igx-banner class="banner-internet">
+      <p>
+        Conectado à Internet. Este aplicativo requer conexão ativa para funcionar gratuitamente.
+      </p>
+      <igx-icon class="icon">
+        mail
+      </igx-icon>
+    </igx-banner>
+    <div class="column-layout cadastro-header">
+      <h4 class="content">
+        Criar Conta no FALA ALÉM
+      </h4>
+      <p class="content">
+        Rápido, gratuito e sem e-mail. Utilize apenas o seu número de telefone e o código postal de qualquer país.
+      </p>
+    </div>
+    <div class="column-layout campos-cadastro">
+      <igx-input-group type="border" class="telefone-input">
+        <igx-prefix>
+          <igx-icon class="icon-g-6g-1-7c">
+            phone
+          </igx-icon>
+        </igx-prefix>
+        <input type="tel" [(ngModel)]="value" placeholder="+55 11 99999-9999" required="true" igxInput #igxInput />
+        <label igxLabel>Número de Telefone</label>
+        @if (igxInput.validity.valueMissing) {
+          <igx-hint>This field is required</igx-hint>
+        }
+      </igx-input-group>
+      <igx-input-group type="border" class="telefone-input">
+        <igx-prefix>
+          <igx-icon class="icon-g-6g-1-7c">
+            map
+          </igx-icon>
+        </igx-prefix>
+        <input type="text" [(ngModel)]="value1" placeholder="Insira o código postal do seu país" required="true" igxInput #igxInput1 />
+        <label igxLabel>Código Postal / ZIP Code</label>
+        @if (igxInput1.validity.valueMissing) {
+          <igx-hint>Aceita qualquer formato internacional.</igx-hint>
+        }
+      </igx-input-group>
+      <button igxButton="contained" type="button" class="enviar-sms-button">
+        <igx-icon>
+          sms
+        </igx-icon>
+        <span>Enviar Código de Confirmação por SMS</span>
+      </button>
+      <igx-input-group type="border" class="telefone-input">
+        <igx-prefix>
+          <igx-icon class="icon-g-6g-1-7c">
+            lock
+          </igx-icon>
+        </igx-prefix>
+        <input type="number" [ngModel]="value2" placeholder="Digite o código recebido" required="true" igxInput (ngModelChange)="value2 = stringToNumber($event)" #igxInput2 />
+        <label igxLabel>Código de Confirmação SMS</label>
+        @if (igxInput2.validity.valueMissing) {
+          <igx-hint>This field is required</igx-hint>
+        }
+      </igx-input-group>
+      <button igxButton="contained" type="button" class="finalizar-cadastro-button">
+        <igx-icon>
+          verified_user
+        </igx-icon>
+        <span>Finalizar Criação de Conta</span>
+      </button>
+    </div>
+  </form>
+</div>

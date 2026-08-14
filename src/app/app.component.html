@@ -1,0 +1,35 @@
+<igx-navbar class="top-navigation-fala-alem">
+  <igx-navbar-action>
+    <button igxIconButton="flat" [igxToggleAction]="sidebarDrawer">
+      <igx-icon>
+        menu
+      </igx-icon>
+    </button>
+  </igx-navbar-action>
+  <igx-navbar-title class="navbar-content">
+    <h6 class="h6">
+      FALA ALÉM - Comunicação Sem Fronteiras
+    </h6>
+  </igx-navbar-title>
+</igx-navbar>
+<div class="row-layout shell-body-container">
+  <igx-nav-drawer [isOpen]="true" [pin]="true" width="320px" #sidebarDrawer class="sidebar-drawer">
+    <ng-template igxDrawer>
+      <div igxDrawerItem [active]="isActive(`/cadastro-de-conta`)" [routerLink]="[`/cadastro-de-conta`]">
+        <span>Cadastrar Conta</span>
+      </div>
+      <div igxDrawerItem [active]="isActive(`/sugestes-e-amigos`)" [routerLink]="[`/sugestes-e-amigos`]">
+        <span>Sugestões de Amizade</span>
+      </div>
+      <div igxDrawerItem [active]="isActive(`/videochamada-traduzida`)" [routerLink]="[`/videochamada-traduzida`]">
+        <span>Fazer Videochamada</span>
+      </div>
+      <div igxDrawerItem [active]="isActive(`/histrico-de-registros`)" [routerLink]="[`/histrico-de-registros`]">
+        <span>Histórico e Áudios</span>
+      </div>
+    </ng-template>
+  </igx-nav-drawer>
+  <div class="main-view-container">
+    <router-outlet></router-outlet>
+  </div>
+</div>

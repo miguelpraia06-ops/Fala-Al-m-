@@ -1,0 +1,83 @@
+<div class="column-layout amigos-wrapper">
+  <div class="column-layout amigos-title-header">
+    <h3 class="content">
+      Sugestões de Amizade
+    </h3>
+    <p class="content">
+      Procure novos amigos globais para iniciar chamadas traduzidas em tempo real.
+    </p>
+  </div>
+  <div class="row-layout filtros-amigos">
+    <igx-input-group type="search" class="user-input">
+      <igx-prefix>
+        <igx-icon class="icon-pd-6q-9s">
+          search
+        </igx-icon>
+      </igx-prefix>
+      <input type="search" [(ngModel)]="value" placeholder="Pesquisar contatos ou códigos postais..." igxInput />
+      <label igxLabel>Search</label>
+    </igx-input-group>
+    <div class="row-layout selects-filtro">
+      <igx-select type="box" placeholder="Selecione" class="user-input">
+        <igx-select-item value="pt">
+          Português
+        </igx-select-item>
+        <igx-select-item value="en">
+          Inglês
+        </igx-select-item>
+        <igx-select-item value="zh">
+          Mandarim
+        </igx-select-item>
+        <igx-select-item value="es">
+          Espanhol
+        </igx-select-item>
+        <label igxLabel>Idioma Principal</label>
+      </igx-select>
+    </div>
+  </div>
+  <div class="column-layout lista-de-amigos-layout">
+    <h5 class="content">
+      Pessoas que você talvez conheça
+    </h5>
+    <div class="row-layout grid-amigos-container">
+      @for (item of falaAlemPotentialFriendsPotentialFriends; track item) {
+        <igx-card class="card-sugestao-amigo">
+          <igx-card-header>
+            <h3 igxCardHeaderTitle>
+              {{ item.name }}
+            </h3>
+            <h5 igxCardHeaderSubtitle>
+              {{ item.locationCode }}
+            </h5>
+          </igx-card-header>
+          <igx-card-content>
+            <div class="column-layout column-layout-sl-1-9s">
+              <div class="row-layout row-layout-lnju-6h">
+                <igx-icon class="icon-k-0-6-4u-3">
+                  translate
+                </igx-icon>
+                <p class="content">
+                  Fala:
+                </p>
+                <p class="content">
+                  {{ item.mainLanguage }}
+                </p>
+              </div>
+            </div>
+          </igx-card-content>
+          <igx-card-actions>
+            <ng-container igxStart>
+              <button igxButton="contained" type="button" class="button-4-1njy">
+                <igx-icon>
+                  person_add
+                </igx-icon>
+                <span>Enviar Pedido</span>
+              </button>
+            </ng-container>
+            <ng-container igxEnd></ng-container>
+          </igx-card-actions>
+        </igx-card>
+      }
+    </div>
+  </div>
+</div>
